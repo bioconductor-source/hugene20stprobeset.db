@@ -1,0 +1,8 @@
+{
+  "filename": "hugene20stprobeset.db_8.8.0.tar.gz",
+  "maintainer": "Biocore Package Maintainer <maintainer@bioconductor.org>",
+  "package": "hugene20stprobeset.db",
+  "source_ver": "src/contrib/hugene20stprobeset.db_8.8.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/hugene20stprobeset.db_8.8.0.tar.gz",
+  "version": "8.8.0"
+}
